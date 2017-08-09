@@ -5,7 +5,7 @@ The following settings are required in your configuration object:
 |Setting|Type|Default|Description|
 |---|---|---|---|
 |`wsid`|Integer|`0`|Website ID.|
-|`locale`|String|`en_US`|Desired langage and currency.|
+|`locale`|String|`en_US`|Desired langage and currency. [More info](https://github.com/Multipass-net/Multipass.js/wiki/Locales).|
 
 ## Custom Settings
 
