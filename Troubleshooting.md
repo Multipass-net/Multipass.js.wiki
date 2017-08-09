@@ -1,5 +1,13 @@
 ## Debug Mode
 
+Debug mode can be enabled when initialising the `multipass.js` script by setting `debug` to `true`, like so :
+
+```html
+<script>
+  var multipass = new Multipass.default({ locale: 'fr_FR', wsid: 1, debug: true});
+</script>
+```
+
 ## Auto-Debug Messages
 
 ### Website ID required
