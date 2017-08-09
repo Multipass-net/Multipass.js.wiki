@@ -18,7 +18,7 @@ More info : [Required Settings](https://github.com/Multipass-net/Multipass.js/wi
 
 ### Fully Qualified Domain Name required
 
-Multipass authentication cookies are saved with browser cookies. If you are developing on `localhost`, your browser will be unable to save cookies, meaning that the authentication will not complete.
+Multipass authentication cookies are saved with browser cookies. If you are not developing on a test domain or `localhost`, your browser will be unable to save cookies, meaning that the authentication will not complete.
 
 More info : [What is a Fully Qualified Domain Name ?](https://en.wikipedia.org/wiki/Fully_qualified_domain_name)
 
